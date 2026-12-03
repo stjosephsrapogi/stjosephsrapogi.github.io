@@ -26,6 +26,7 @@ export type Database = {
           phone: string
           student_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           current_school?: string | null
@@ -59,6 +60,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: number
           is_live?: boolean
@@ -87,6 +89,7 @@ export type Database = {
           video_path: string | null
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           author_id?: string
           body?: string
@@ -114,6 +117,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -142,7 +146,7 @@ export type Database = {
       }
       is_staff: { Args: { _user_id: string }; Returns: boolean }
       list_accounts: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           created_at: string
           email: string
