@@ -12,6 +12,13 @@ export const school = {
   type: "Public Boys' Boarding National School",
   cluster: "C1",
   founded: 1961,
+  chaplaincy: {
+    founders: "the Utrich brothers, Roman Catholic missionaries from the Netherlands",
+    choirName: "St. Joseph's School Rapogi Chaplaincy Choir",
+    fraternity: "Young Christian Students (YCS)",
+    channelUrl: "https://www.youtube.com/@stjosephrapogichaplaincy8165",
+    musicCredits: "Luke Oketch and Mbegu Nyingine Production",
+  },
   principal: "Mr. Erastus Nyagwa",
   deputyPrincipal: {
     name: "Mr Duncan Jumba",
@@ -47,6 +54,7 @@ export const navLinks = [
   { to: "/about", label: "About" },
   { to: "/academics", label: "Academics" },
   { to: "/student-life", label: "Student Life" },
+  { to: "/chaplaincy", label: "Chaplaincy" },
   { to: "/admissions", label: "Admissions" },
   { to: "/alumni", label: "Alumni" },
   { to: "/news", label: "News" },

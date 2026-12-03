@@ -1,10 +1,11 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
 import { Church, Cross, FlaskConical, Mic2, Moon, Music, Tent, Trophy, Users } from "lucide-react";
 
 import { CtaBand } from "@/components/site/CtaBand";
 import { PageHero, SectionHeading } from "@/components/site/PageHero";
 import { photos } from "@/lib/photos";
+import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/student-life")({
   head: () =>
@@ -220,6 +221,9 @@ function StudentLife() {
                 <span className="text-sm">An on-campus mosque for Muslim students</span>
               </li>
             </ul>
+            <Button asChild variant="outline" className="mt-8">
+              <Link to="/chaplaincy"><Music /> Chaplaincy & choir</Link>
+            </Button>
           </div>
         </div>
       </section>

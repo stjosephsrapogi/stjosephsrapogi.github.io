@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Add Chaplaincy page, faith and YCS choir information, and 13 official YouTube choir performances (YouTube may require sign-in for playback)
+
 - [x] Add principal photo (About + Home)
 - [x] Use the new real school photos across pages, add a Gallery page
 - [x] Add official phones, email and postal address to Contact page, footer and header

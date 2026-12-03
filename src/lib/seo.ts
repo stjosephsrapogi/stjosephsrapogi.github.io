@@ -50,6 +50,7 @@ export const sitePages = [
   "/about",
   "/academics",
   "/student-life",
+  "/chaplaincy",
   "/admissions",
   "/alumni",
   "/gallery",

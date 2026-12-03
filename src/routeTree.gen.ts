@@ -15,6 +15,7 @@ import { Route as AcademicsRouteImport } from './routes/academics'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AdmissionsRouteImport } from './routes/admissions'
 import { Route as AlumniRouteImport } from './routes/alumni'
+import { Route as ChaplaincyRouteImport } from './routes/chaplaincy'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as NewsRouteImport } from './routes/news'
@@ -51,6 +52,11 @@ const AlumniRoute = AlumniRouteImport.update({
   path: '/alumni',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ChaplaincyRoute = ChaplaincyRouteImport.update({
+  id: '/chaplaincy',
+  path: '/chaplaincy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
@@ -84,6 +90,7 @@ export interface FileRoutesByFullPath {
   '/admin': typeof AdminRoute
   '/admissions': typeof AdmissionsRoute
   '/alumni': typeof AlumniRoute
+  '/chaplaincy': typeof ChaplaincyRoute
   '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/news': typeof NewsRoute
@@ -97,6 +104,7 @@ export interface FileRoutesByTo {
   '/admin': typeof AdminRoute
   '/admissions': typeof AdmissionsRoute
   '/alumni': typeof AlumniRoute
+  '/chaplaincy': typeof ChaplaincyRoute
   '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/news': typeof NewsRoute
@@ -111,6 +119,7 @@ export interface FileRoutesById {
   '/admin': typeof AdminRoute
   '/admissions': typeof AdmissionsRoute
   '/alumni': typeof AlumniRoute
+  '/chaplaincy': typeof ChaplaincyRoute
   '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/news': typeof NewsRoute
@@ -126,6 +135,7 @@ export interface FileRouteTypes {
     | '/admin'
     | '/admissions'
     | '/alumni'
+    | '/chaplaincy'
     | '/contact'
     | '/gallery'
     | '/news'
@@ -139,6 +149,7 @@ export interface FileRouteTypes {
     | '/admin'
     | '/admissions'
     | '/alumni'
+    | '/chaplaincy'
     | '/contact'
     | '/gallery'
     | '/news'
@@ -152,6 +163,7 @@ export interface FileRouteTypes {
     | '/admin'
     | '/admissions'
     | '/alumni'
+    | '/chaplaincy'
     | '/contact'
     | '/gallery'
     | '/news'
@@ -166,6 +178,7 @@ export interface RootRouteChildren {
   AdminRoute: typeof AdminRoute
   AdmissionsRoute: typeof AdmissionsRoute
   AlumniRoute: typeof AlumniRoute
+  ChaplaincyRoute: typeof ChaplaincyRoute
   ContactRoute: typeof ContactRoute
   GalleryRoute: typeof GalleryRoute
   NewsRoute: typeof NewsRoute
@@ -217,6 +230,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AlumniRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/chaplaincy': {
+      id: '/chaplaincy'
+      path: '/chaplaincy'
+      fullPath: '/chaplaincy'
+      preLoaderRoute: typeof ChaplaincyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/contact': {
       id: '/contact'
       path: '/contact'
@@ -262,6 +282,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdminRoute: AdminRoute,
   AdmissionsRoute: AdmissionsRoute,
   AlumniRoute: AlumniRoute,
+  ChaplaincyRoute: ChaplaincyRoute,
   ContactRoute: ContactRoute,
   GalleryRoute: GalleryRoute,
   NewsRoute: NewsRoute,

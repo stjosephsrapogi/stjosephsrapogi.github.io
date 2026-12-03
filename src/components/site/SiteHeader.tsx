@@ -47,7 +47,7 @@ export function SiteHeader() {
             <Link
               key={l.to}
               to={l.to}
-              className="whitespace-nowrap rounded-md px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
+              className="whitespace-nowrap rounded-md px-2 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
               activeProps={{ className: "text-primary font-semibold" }}
             >
               {l.label}

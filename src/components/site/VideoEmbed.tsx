@@ -67,7 +67,7 @@ export function VideoEmbed({
       <button
         type="button"
         onClick={() => setPlaying(true)}
-        aria-label={`Play the documentary: ${title}`}
+        aria-label={`Play video: ${title}`}
         className="group absolute inset-0 flex items-center justify-center"
       >
         <span className="flex h-20 w-20 items-center justify-center rounded-full bg-accent text-accent-foreground shadow-crest transition-transform group-hover:scale-110 md:h-24 md:w-24">

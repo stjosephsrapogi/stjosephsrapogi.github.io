@@ -42,3 +42,4 @@ use the editor.
 - News & live: staff post from `/admin` (client-only page, email/password sign-in) straight into Cloud tables guarded by RLS; roles live in `user_roles` (admin/editor) and the school's own inboxes become admin on signup via a database trigger. Public pages read news and the live-stream setting in the browser with TanStack Query (no loaders), because the GitHub build is prerendered and would otherwise show stale posts.
 - News media sits in a private storage bucket (the workspace blocks public buckets); `src/lib/news.ts` turns file paths into temporary signed links when posts load.
 - Live streams and social videos are embedded links parsed by `src/lib/embeds.ts` (YouTube, TikTok, Facebook, Instagram); the site never hosts a stream itself.
+- Chaplaincy performances are a curated list of verified official-channel video IDs in `src/lib/chaplaincy.ts`, played through the shared click-to-play player; no runtime scraping is needed on static hosting.

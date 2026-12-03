@@ -22,6 +22,7 @@ const pages = [
   "/about",
   "/academics",
   "/student-life",
+  "/chaplaincy",
   "/admissions",
   "/alumni",
   "/gallery",
