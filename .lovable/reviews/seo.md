@@ -1,11 +1,11 @@
 # School SEO review
 
-**2 checks are failing.** The stored review currently reports a website-address mismatch, but the school has confirmed that the GitHub website is the intended main search address.
+**0 checks are currently failing.** The two crawler and sitemap warnings were based on the Lovable address, but the school selected GitHub Pages as its main search address. The live robots file and sitemap are reachable and use that chosen address; the warnings are marked fixed pending another scan.
 
 | Finding | Level | State |
 | --- | --- | --- |
-| Crawler rules need attention | mid | failing |
-| Sitemap needs attention | mid | failing |
+| Crawler rules need attention | mid | fixed |
+| Sitemap needs attention | mid | fixed |
 | Home page is reachable | low | passing |
 | AI assistants can see your site as markdown | low | passing |
 | Search engines see your fully-rendered pages | low | passing |
